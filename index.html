@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./signup.css">
+  <script type="module" defer src="./signup.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playpen+Sans:wght@100..800&display=swap');
+  </style>
+  <title>Sign Up | Sheks ToDo App</title>
+  
+</head>
+<body>
+  <main class="main">
+    <section class="container">
+      <div id="signup" class="content">
+        <p>Welcome to Sheks ToDo App</p>
+        <p style="text-align: center; font-size: small;margin-top: 5px; margin-bottom: 8px; color: #32213A;">This project was built for hands-on practice to deepen my understanding of real-world concepts.</p>
+        <h1>Get Started</h1>
+        <form id="signInForm">
+          <div>
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="Enter your email address" required>
+            <small class="errorMsg"></small>
+          </div>
+          
+          <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter password" required>
+            <small class="errorMsg"></small>
+            <small class="strength"></small>
+          </div>
+
+          <div>
+            <label for="password">Confirm Password</label>
+            <input id="confirmPassword" type="password" placeholder="Re-enter password" required>
+            <small class="errorMsg"></small>
+          </div>
+          <button type="submit">Sign Up</button>
+          <small class="alert" style="display: none;">This account already exists!</small>
+        </form>
+
+        <div class="loginRedirection">
+          <p>Already have an account?</p>
+          <button>Login</button>
+        </div>
+      </div>
+
+      <div id="verify" class="content" style="display: none;">
+        <h1>You're almost there!</h1>
+        <p>A code has been sent to your email!</p>
+        <form id="verifyUser">
+          <label for="passcode">Enter OTP for verification</label>
+          <input type="text" id="oneTimePasscode" required>
+
+          <small class="resendCode">Resend code? <span class="timer">(15:00)</span></small>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

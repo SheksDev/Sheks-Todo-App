@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./signup.css">
+  <script type="module" defer src="./login.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playpen+Sans:wght@100..800&display=swap');
+  </style>
+  <title>Login | Sheks ToDo App</title>
+</head>
+<body>
+  <main>
+    <section class="container">
+      <div id="login" class="content">
+        <h1>Welcome Back</h1>
+        <form id="logInForm">
+          <div>
+            <label for="email">Email Address</label>
+            <input id="email" type="email" placeholder="Enter your email address" required>
+            <small class="errorMsg"></small>
+          </div>
+  
+          <div>
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter password" required>
+            <small class="errorMsg"></small>
+            <small class="strength"></small>
+          </div>
+  
+          <small class="resetPassword">Forgot password?</small>
+          <button type="submit">Log In</button>
+        </form>
+      </div>
+
+      <div id="resetPassword" class="content" style="display: none;">
+        <h1>Reset Password</h1>
+        <form id="resetPasswordForm">
+          <div>
+            <label for="password">New Password</label>
+            <input id="newPassword" type="password" placeholder="Enter password" required>
+            <small class="errorMsg"></small>
+            <small class="strength"></small>
+          </div>
+
+          <div>
+            <label for="password">Confirm New Password</label>
+            <input id="confirmNewPassword" type="password" placeholder="Re-enter password" required>
+            <small class="errorMsg"></small>
+          </div>
+          <button type="submit">Save Changes</button>
+        </form>
+      </div>
+
+      <div id="verify" class="content" style="display: none;">
+        <h1>You're almost there!</h1>
+        <p>A code has been sent to your email!</p>
+        <form id="verifyUser">
+          <label for="passcode">Enter OTP for verification</label>
+          <input type="text" id="oneTimePasscode" required>
+      
+          <small class="resendCode">Resend code? <span class="timer">(15:00)</span></small>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
